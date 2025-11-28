@@ -1,0 +1,5 @@
+20251125	17:01:06	516efaac-4a2c-45e0-9f55-2c510061706b	Error: Not Allowed by CORS
+20251125	23:01:51	64035ca8-b69b-40df-ac98-9923d0448459	Error: ENOENT: no such file or directory, stat 'C:\Users\khata\OneDrive\Desktop\Projects\NodeJsPractice\8Router\views\subdir\test.html'
+20251126	16:14:54	309cd1cd-5e7d-4c55-b853-497a2a280dfb	TypeError: Cannot read properties of undefined (reading 'id')
+20251126	17:50:31	82bed5bd-5151-4160-8c34-4029a6720d83	SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)
+20251126	17:50:41	1bf8227c-6220-465b-b586-cf4b1cbc0576	ReferenceError: unsortedArray is not defined
